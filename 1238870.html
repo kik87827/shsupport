@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdnu.www.shinhancard.com/pconts/js/jquery-3.4.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdnu.www.shinhancard.com/pconts/css/shcard/shc-fonts.css?ver=25052" media="all">
+    <link rel="stylesheet" href="https://cdnu.www.shinhancard.com/pconts/css/shcard/shc-js-lib.css?ver=2020" media="all">
+    <link rel="stylesheet" href="https://cdnu.www.shinhancard.com/pconts/css/shcard/common-pc-2020.css?ver=2020" media="all">
+    <link rel="stylesheet" href="https://cdnu.www.shinhancard.com/pconts/css/shcard/common-2020.css?ver=2020" media="all">
+    <link rel="stylesheet" href="https://cdnu.www.shinhancard.com/pconts/css/dx-com-2021.css?ver=25052" media="all">
+    <link rel="stylesheet" href="https://cdnu.www.shinhancard.com/pconts/css/dx-event-2026.css?ver=25052" media="all">
+    <link rel="stylesheet" href="https://cdnu.www.shinhancard.com/pconts/css/shcard/shc-com.css?ver=25052" media="all">
+    <link rel="stylesheet" href="https://cdnu.www.shinhancard.com/pconts/css/shcard/shc-card.css?ver=25052" media="all">
+    <link rel="stylesheet" href="https://cdnu.www.shinhancard.com/pconts/css/dx-operation.css?ver=25052" media="all">
+    <title>Document</title>
+  </head>
+  
+  <body>
+    <script>
+      $(function(){
+       
+      })
+    </script>
+    <style>
+        .custom_combo_item{}
+        .custom_combo{display: inline-block;position: relative;}
+        .custom_combo_btn{height: 38px; cursor: pointer; position: relative;min-width:105px;padding: 1px 13px 0 13px; box-sizing: border-box; border:2px solid #f8f8f8;background-color: #f8f8f8;border-radius: 4px;font-size: 16px;color: #36435e;font-weight: 700;}
+        .custom_combo_btn:after{
+          content: ''; position: absolute; z-index: 10; right: 14px; top: 15px;
+          width: 6px; height: 6px;box-sizing: border-box;
+          border-bottom: 1px solid #36435e; border-left: 1px solid #36435e;
+          transform: rotate(-45deg); -webkit-transform: rotate(-45deg);-ms-transform: rotate(-45deg);
+        }
+        
+        .custom_combo_value{
+          position: relative;display: block;width: 100%;padding-right: 12px;
+          line-height: 24px;box-sizing: border-box;text-align: left;
+          overflow: hidden;text-overflow: ellipsis;white-space: nowrap;
+        }
+        .custom_combo_menu{background-color: #f8f8f8;position: absolute;left: 0;top: 100%; width: 100%; z-index: 11;}
+
+         .custom_combo_item.is_active .custom_combo_btn{border-color: #4868e1;}
+        .custom_combo_container{max-height:280px;overflow-y:auto;}
+        .custom_combo_list{}
+        .custom_combo_option{}
+        .custom_combo_option > a{font-size: 16px; color: #36435e; font-weight: 700; display:block; padding:10px 13px}
+        .custom_combo_option > a:hover{background: #ecedef;}
+        .custom_combo_option.is_selected{}
+    </style>
+    <div style="max-width:1200px;margin:0 auto; padding:200px 0;">
+      <div class="custom_combo_item">
+        <span class="custom_combo">
+          <button type="button" class="custom_combo_btn" aria-expanded="false" aria-haspopup="listbox">
+            <span class="custom_combo_value">5개월</span>
+          </button>
+          <div class="custom_combo_menu" style="display: none">
+            <div class="custom_combo_container" dir="ltr" tabindex="0">
+              <ul class="custom_combo_list" role="listbox">
+                <li role="option" class="custom_combo_option is_selected" aria-selected="true">
+                  <a href="javascript:;" role="button">5개월</a>
+                </li>
+                <li role="option" class="custom_combo_option" aria-selected="false">
+                  <a href="javascript:;" role="button">6개월</a>
+                </li>
+                <li role="option" class="custom_combo_option" aria-selected="false">
+                  <a href="javascript:;" role="button">7개월</a>
+                </li>
+                <li role="option" class="custom_combo_option" aria-selected="false">
+                  <a href="javascript:;" role="button">9개월</a>
+                </li>
+                <li role="option" class="custom_combo_option" aria-selected="false">
+                  <a href="javascript:;" role="button">10개월</a>
+                </li>
+                <li role="option" class="custom_combo_option" aria-selected="false">
+                  <a href="javascript:;" role="button">11개월</a>
+                </li>
+                <li role="option" class="custom_combo_option" aria-selected="false">
+                  <a href="javascript:;" role="button">12개월</a>
+                </li>
+                <li role="option" class="custom_combo_option" aria-selected="false">
+                  <a href="javascript:;" role="button">23개월</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </span>
+      </div>
+    </div>
+  </body>
+</html>
