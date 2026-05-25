@@ -19,7 +19,36 @@
   <body>
     <script>
       $(function(){
-       
+        $(".custom_combo_btn").on("click",function(){
+          var $parent = $(this).closest(".custom_combo_item");
+          optionPosAction();
+          $parent.toggleClass("is_active");
+        });
+        $(".custom_combo_option").on("click",function(){
+          var $parent = $(this).closest(".custom_combo_item");
+          $parent.removeClass("is_active");
+          $parent.find(".custom_combo_value").text($(this).text());
+        });
+        $(document).on("click",function(e){
+          if($(e.target).closest(".custom_combo_item").length === 0){
+            $(".custom_combo_item").removeClass("is_active");
+          }
+        });
+
+        $(window).on("resize",function(){
+          optionPosAction();
+        });
+
+        function optionPosAction(){
+
+          $(".custom_combo_item").each(function(){
+            var $this = $(this);
+            $this.removeClass("reverse");
+            if($this.offset().top > $(window).height()){
+               $this.addClass("reverse");
+            }
+          });
+        }
       })
     </script>
     <style>
@@ -39,9 +68,10 @@
           line-height: 24px;box-sizing: border-box;text-align: left;
           overflow: hidden;text-overflow: ellipsis;white-space: nowrap;
         }
-        .custom_combo_menu{background-color: #f8f8f8;position: absolute;left: 0;top: 100%; width: 100%; z-index: 11;}
+        .custom_combo_menu{background-color: #f8f8f8;position: absolute;left: 0;top: 100%; width: 100%; z-index: 11; display:none;}
 
          .custom_combo_item.is_active .custom_combo_btn{border-color: #4868e1;}
+         .custom_combo_item.is_active .custom_combo_menu{display:block;}
         .custom_combo_container{max-height:280px;overflow-y:auto;}
         .custom_combo_list{}
         .custom_combo_option{}
@@ -49,38 +79,38 @@
         .custom_combo_option > a:hover{background: #ecedef;}
         .custom_combo_option.is_selected{}
     </style>
-    <div style="max-width:1200px;margin:0 auto; padding:200px 0;">
+    <div style="max-width:1200px;margin:0 auto; padding:1200px 0 200px;">
       <div class="custom_combo_item">
         <span class="custom_combo">
           <button type="button" class="custom_combo_btn" aria-expanded="false" aria-haspopup="listbox">
             <span class="custom_combo_value">5개월</span>
           </button>
-          <div class="custom_combo_menu" style="display: none">
+          <div class="custom_combo_menu">
             <div class="custom_combo_container" dir="ltr" tabindex="0">
               <ul class="custom_combo_list" role="listbox">
                 <li role="option" class="custom_combo_option is_selected" aria-selected="true">
-                  <a href="javascript:;" role="button">5개월</a>
+                  <a href="javascript:;" role="button" data-value="1">5개월</a>
                 </li>
                 <li role="option" class="custom_combo_option" aria-selected="false">
-                  <a href="javascript:;" role="button">6개월</a>
+                  <a href="javascript:;" role="button" data-value="2">6개월</a>
                 </li>
                 <li role="option" class="custom_combo_option" aria-selected="false">
-                  <a href="javascript:;" role="button">7개월</a>
+                  <a href="javascript:;" role="button" data-value="3">7개월</a>
                 </li>
                 <li role="option" class="custom_combo_option" aria-selected="false">
-                  <a href="javascript:;" role="button">9개월</a>
+                  <a href="javascript:;" role="button" data-value="4">9개월</a>
                 </li>
                 <li role="option" class="custom_combo_option" aria-selected="false">
-                  <a href="javascript:;" role="button">10개월</a>
+                  <a href="javascript:;" role="button" data-value="5">10개월</a>
                 </li>
                 <li role="option" class="custom_combo_option" aria-selected="false">
-                  <a href="javascript:;" role="button">11개월</a>
+                  <a href="javascript:;" role="button" data-value="6">11개월</a>
                 </li>
                 <li role="option" class="custom_combo_option" aria-selected="false">
-                  <a href="javascript:;" role="button">12개월</a>
+                  <a href="javascript:;" role="button" data-value="7">12개월</a>
                 </li>
                 <li role="option" class="custom_combo_option" aria-selected="false">
-                  <a href="javascript:;" role="button">23개월</a>
+                  <a href="javascript:;" role="button" data-value="8">23개월</a>
                 </li>
               </ul>
             </div>
