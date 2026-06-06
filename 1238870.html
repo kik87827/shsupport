@@ -78,8 +78,28 @@
         .custom_combo_option > a{font-size: 16px; color: #36435e; font-weight: 700; display:block; padding:10px 13px}
         .custom_combo_option > a:hover{background: #ecedef;}
         .custom_combo_option.is_selected{}
+
+
+        .bar_graph_wrap{max-width:522px; margin:0 auto;}
+        .bar_graph_table_wrap{margin-bottom:100px;}
+        .bar_graph_table{display:flex; height:14px; position:relative; gap:3px; }
+        .bar_graph_cell{flex:1; position:relative;}
+        .bar_graph_cell:before{display:block; content:''; height:14px; border-radius:2px; background:#e1e5f7;}
+        .bar_graph_cell.color:before{background-color:#36435e;}
+        .bar_unit_wrap{display:block; width:1px; margin:0 auto; position:relative; height:20px;}
+        .bar_unit_wrap > .text_node{ display:inline-block; position:absolute;top:0;left:50%; transform: translateX(-50%); white-space: nowrap;text-align: center;color: #888;font-size: 13px;font-weight: 900; margin-top:8px;}
+        .bar_word_bubble{position:absolute; padding:4.5px 12px; bottom:30px; left:-30px; background:#3d4964; border-radius: 4px;}
+        .bar_word_bubble > .text_node{display:inline-block; font-size: 13px; font-weight: 400; color: #fff;  white-space: nowrap;}
+        .bubble_pointer{position: absolute;bottom: 22px;display: block;left: 50%; transform: translateX(-50%);  width: 0;height: 0;border-left: 5px solid transparent;border-right: 5px solid transparent;border-top: 8px solid #3d4964;}
+    
+        .bar_graph_table.else_type{}
+        .bar_graph_table.else_type .bar_graph_cell:first-of-type .bar_unit_wrap{width:auto;text-align: left;}
+        .bar_graph_table.else_type .bar_graph_cell:first-of-type .bar_unit_wrap .text_node{left:0; transform: translateX(0);}
+        .bar_graph_table.else_type .bar_graph_cell:last-of-type .bar_unit_wrap{width:auto;}
+        .bar_graph_table.else_type .bar_graph_cell:last-of-type .bar_unit_wrap .text_node{left:auto;right:0; transform: translateX(0);}
+        .bar_graph_table.else_type .bar_graph_cell:last-of-type{}
     </style>
-    <div style="max-width:1200px;margin:0 auto; padding:1200px 0 200px;">
+    <div style="max-width:1200px;margin:0 auto; padding:200px 0 200px;">
       <div class="custom_combo_item">
         <span class="custom_combo">
           <button type="button" class="custom_combo_btn" aria-expanded="false" aria-haspopup="listbox">
@@ -116,6 +136,336 @@
             </div>
           </div>
         </span>
+      </div>
+
+      <div class="bar_graph_wrap">
+        <!-- 5개월 -->
+        <div class="bar_graph_table_wrap">
+          <div class="bar_graph_table">
+            <div class="bar_graph_cell">
+              <div class="bar_unit_wrap">
+                <div class="text_node">1회차</div>
+              </div>
+            </div>
+            <div class="bar_graph_cell">
+            </div>
+            <div class="bar_graph_cell color">
+              <div class="bar_word_bubble">
+                <span class="text_node">3회차 부터 신한카드가 지원해 드려요!</span>
+              </div>
+              <span class="bubble_pointer"></span>
+              <div class="bar_unit_wrap">
+                <div class="text_node">3회차</div>
+              </div>
+            </div>
+            <div class="bar_graph_cell color">
+            </div>
+            <div class="bar_graph_cell color">
+              <div class="bar_unit_wrap">
+                <div class="text_node">5회차</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- // 5개월 -->
+        <!-- 6개월 -->
+         <div class="bar_graph_table_wrap">
+           <div class="bar_graph_table">
+             <div class="bar_graph_cell">
+              <div class="bar_unit_wrap">
+                <div class="text_node">1회차</div>
+              </div>
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell color">
+               <div class="bar_word_bubble">
+                 <span class="text_node">4회차 부터 신한카드가 지원해 드려요!</span>
+               </div>
+               <span class="bubble_pointer"></span>
+               <div class="bar_unit_wrap">
+                 <div class="text_node">4회차</div>
+               </div>
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+              <div class="bar_unit_wrap">
+                <div class="text_node">6회차</div>
+              </div>
+             </div>
+           </div>
+         </div>
+        <!-- // 6개월 -->
+        <!-- 7개월 -->
+         <div class="bar_graph_table_wrap">
+           <div class="bar_graph_table">
+             <div class="bar_graph_cell">
+              <div class="bar_unit_wrap">
+                <div class="text_node">1회차</div>
+              </div>
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell color">
+               <div class="bar_word_bubble">
+                 <span class="text_node">4회차 부터 신한카드가 지원해 드려요!</span>
+               </div>
+               <span class="bubble_pointer"></span>
+               <div class="bar_unit_wrap">
+                 <div class="text_node">4회차</div>
+               </div>
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+              <div class="bar_unit_wrap">
+                <div class="text_node">7회차</div>
+              </div>
+             </div>
+           </div>
+         </div>
+        <!-- // 7개월 -->
+        <!-- 9개월 -->
+         <div class="bar_graph_table_wrap">
+           <div class="bar_graph_table">
+             <div class="bar_graph_cell">
+              <div class="bar_unit_wrap">
+                <div class="text_node">1회차</div>
+              </div>
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell color">
+               <div class="bar_word_bubble">
+                  <span class="text_node">5회차 부터 신한카드가 지원해 드려요!</span>
+               </div>
+               <span class="bubble_pointer"></span>
+               <div class="bar_unit_wrap">
+                 <div class="text_node">5회차</div>
+               </div>
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+              <div class="bar_unit_wrap">
+                <div class="text_node">9회차</div>
+              </div>
+             </div>
+           </div>
+         </div>
+        <!-- // 9개월 -->
+        <!-- 10개월 -->
+         <div class="bar_graph_table_wrap">
+           <div class="bar_graph_table">
+             <div class="bar_graph_cell">
+              <div class="bar_unit_wrap">
+                <div class="text_node">1회차</div>
+              </div>
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell color">
+               <div class="bar_word_bubble">
+                <span class="text_node">5회차 부터 신한카드가 지원해 드려요!</span>
+               </div>
+               <span class="bubble_pointer"></span>
+               <div class="bar_unit_wrap">
+                 <div class="text_node">5회차</div>
+               </div>
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+              <div class="bar_unit_wrap">
+                <div class="text_node">10회차</div>
+              </div>
+             </div>
+           </div>
+         </div>
+        <!-- // 10개월 -->
+        <!-- 11개월 -->
+         <div class="bar_graph_table_wrap">
+           <div class="bar_graph_table">
+             <div class="bar_graph_cell">
+              <div class="bar_unit_wrap">
+                <div class="text_node">1회차</div>
+              </div>
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell color">
+               <div class="bar_word_bubble">
+                  <span class="text_node">6회차 부터 신한카드가 지원해 드려요!</span>
+               </div>
+               <span class="bubble_pointer"></span>
+               <div class="bar_unit_wrap">
+                 <div class="text_node">6회차</div>
+               </div>
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+              <div class="bar_unit_wrap">
+                <div class="text_node">11회차</div>
+              </div>
+             </div>
+           </div>
+         </div>
+        <!-- // 11개월 -->
+        <!-- 12개월 -->
+         <div class="bar_graph_table_wrap">
+           <div class="bar_graph_table">
+             <div class="bar_graph_cell">
+              
+                <div class="bar_unit_wrap">
+                  <div class="text_node">1회차</div>
+                </div>
+                
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell color">
+               <div class="bar_word_bubble">
+                 <span class="text_node">6회차 부터 신한카드가 지원해 드려요!</span>
+               </div>
+               <span class="bubble_pointer"></span>
+               
+                <div class="bar_unit_wrap">
+                  <div class="text_node">6회차</div>
+                </div>
+                
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+              
+                <div class="bar_unit_wrap">
+                  <div class="text_node">12회차</div>
+                </div>
+                
+             </div>
+           </div>
+         </div>
+        <!-- // 12개월 -->
+         <!-- 23개월 -->
+         <div class="bar_graph_table_wrap">
+           <div class="bar_graph_table else_type">
+             <div class="bar_graph_cell">
+              
+                <div class="bar_unit_wrap">
+                  <div class="text_node">1회차</div>
+                </div>
+                
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell">
+             </div>
+             <div class="bar_graph_cell color">
+               <div class="bar_word_bubble">
+                 <span class="text_node">11회차 부터 신한카드가 지원해 드려요!</span>
+               </div>
+               <span class="bubble_pointer"></span>
+               
+                <div class="bar_unit_wrap">
+                  <div class="text_node">11회차</div>
+                </div>
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+             </div>
+             <div class="bar_graph_cell color">
+              <div class="bar_unit_wrap">
+                <div class="text_node">23회차</div>
+              </div>
+             </div>
+           </div>
+         </div>
+        <!-- // 23개월 -->
       </div>
     </div>
   </body>
