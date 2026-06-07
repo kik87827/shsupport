@@ -88,7 +88,7 @@
         .bar_graph_cell.color:before{background-color:#36435e;}
         .bar_unit_wrap{display:block; width:1px; margin:0 auto; position:relative; height:20px;}
         .bar_unit_wrap > .text_node{ display:inline-block; position:absolute;top:0;left:50%; transform: translateX(-50%); white-space: nowrap;text-align: center;color: #888;font-size: 13px;font-weight: 900; margin-top:8px;}
-        .bar_word_bubble{position:absolute; padding:4.5px 12px; bottom:30px; left:-30px; background:#3d4964; border-radius:4px;}
+        .bar_word_bubble{position:absolute; padding:4.5px 12px; bottom:29px; left:-30px; background:#3d4964; border-radius:4px; min-width:228px; text-align: center;}
 
         .bar_graph_cell.bubble_right .bar_word_bubble{left:auto; right:0;}
 
@@ -127,7 +127,7 @@
       $(window).on("load resize", bubblePosAction);
       bubblePosAction();
     </script>
-    <div style="max-width:1200px;margin:0 auto; padding:200px 0 200px;">
+    <div style="max-width:1200px;margin:0 auto; padding:200px 24px 200px;">
       <div class="custom_combo_item">
         <span class="custom_combo">
           <button type="button" class="custom_combo_btn" aria-expanded="false" aria-haspopup="listbox">
